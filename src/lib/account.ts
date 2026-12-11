@@ -10,8 +10,8 @@ export const account = {
   iban: "AE46 0230 0012 3456 7890 123",
   swift: "CBDUAEAD",
   currency: "USD",
-  availableBalance: 20_047_862.18,
-  ledgerBalance: 20_062_140.18,
+  availableBalance: 120_047_862.18,
+  ledgerBalance: 120_062_140.18,
   holdAmount: 14_278.0,
   status: "Active",
   openedOn: "2019-03-14",
@@ -24,7 +24,7 @@ export const relatedAccounts = [
     product: "Current Account — USD",
     masked: "••••8901",
     currency: "USD",
-    available: 20_047_862.18,
+    available: 120_047_862.18,
     primary: true,
   },
   {
@@ -342,7 +342,7 @@ export const cards = [
     holder: "Prince Hamad",
     expiry: "03/29",
     limit: null,
-    available: 20_047_862.18,
+    available: 120_047_862.18,
     status: "Active",
   },
 ];
